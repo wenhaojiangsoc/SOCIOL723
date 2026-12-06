@@ -24,6 +24,10 @@ Midterm/midterm.pdf
 Midterm/midterm_numbers.*
 Midterm/midterm_answers.tex
 
+# the final exam stays local; only the answer key PDF is tracked (exam given Dec 3)
+Final/*
+!Final/final_answers.pdf
+
 # mid-semester feedback survey stays private
 Midterm Feedback/
 
